@@ -3,8 +3,7 @@ provider "aws" {
 default_tags {
    tags = {
       Environment = "Development"
-      Name        = "Leonie / Musab"
-      ManagedBy   = "Terraform"
+      Name        = "practice-server"
 }
 }
 }
